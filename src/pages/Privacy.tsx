@@ -1,0 +1,1 @@
+export default function Privacy(){return <section className="shell py-12"><h1>Конфиденциальность</h1><p>Прототип не собирает заявки. Юридические документы должны быть утверждены до коммерческого запуска.</p></section>}
