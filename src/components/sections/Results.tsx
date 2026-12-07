@@ -33,7 +33,7 @@ export default function Results() {
         </div>
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {cases.map(item => {
-            const filename = encodeURIComponent(item.file.replaceAll(' ', '_'));
+            const filename = encodeURIComponent(item.file.replace(/ /g, '_'));
             const source = 'https://commons.wikimedia.org/wiki/File:' + filename;
             const image = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + filename + '?width=960';
             return (
