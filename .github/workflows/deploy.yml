@@ -24,6 +24,7 @@ jobs:
         run: npm run build
         env:
           VITE_TELEGRAM_USERNAME: ${{ vars.VITE_TELEGRAM_USERNAME }}
+          VITE_APPLICATION_FORM_URL: ${{ vars.VITE_APPLICATION_FORM_URL }}
       - name: Install browser for smoke test
         run: |
           npm install --no-save --package-lock=false playwright
