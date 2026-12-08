@@ -34,18 +34,17 @@ export default function Results() {
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {cases.map(item => {
             const filename = encodeURIComponent(item.file.replace(/ /g, '_'));
-            const source = 'https://commons.wikimedia.org/wiki/File:' + filename;
             const image = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + filename + '?width=960';
             return (
               <article key={item.university} className="flex min-w-0 flex-col gap-3 rounded-xl bg-[#f6f7fa] p-5">
+                <h4 className="text-[23px] font-semibold leading-tight text-[#14244b]">{item.university}</h4>
                 <div className="relative h-[190px] overflow-hidden rounded-xl bg-[#d9e0ea] sm:h-[230px]">
                   <img src={image} alt={'Кампус ' + item.university} loading="lazy" decoding="async" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
                 </div>
                 <p className="flex items-center gap-2 text-[13px] font-medium text-[#536174]"><span aria-hidden="true">{item.flag}</span>{item.country}</p>
-                <h4 className="text-[23px] font-semibold leading-tight text-[#14244b]">{item.university}</h4>
                 <p className="text-base text-[#536174]">{item.program}</p>
                 <p className="text-sm leading-normal text-[#505c73]">{item.description}</p>
-                <p className="mt-auto text-[11px] leading-normal text-[#505c73]">Фото: <a href={source} target="_blank" rel="noopener noreferrer" className="underline">{item.author}</a>, <a href={'https://creativecommons.org/licenses/by-sa/' + item.license + '/'} target="_blank" rel="noopener noreferrer" className="underline">CC BY-SA {item.license}</a>. Кадрирование.</p>
+
               </article>
             );
           })}

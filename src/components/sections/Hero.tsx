@@ -22,11 +22,6 @@ export default function Hero() {
           <Link to={{ pathname: '/', hash: '#services' }} className="text-[15px] font-medium text-[#0066b3] hover:underline">Смотреть услуги ↓</Link>
         </div>
       </div>
-      <div className="relative flex justify-end px-4 pb-2 text-[11px]">
-        <span className="rounded bg-white/90 px-2 py-1 text-[#14244b]">
-          SNU · фото: <a className="underline" href="https://commons.wikimedia.org/wiki/File:%EC%A0%95%EB%AC%B8%EA%B4%91%EC%9E%A5.jpg" target="_blank" rel="noopener noreferrer">서어현</a> · <a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · кадрирование
-        </span>
-      </div>
     </section>
   );
 }
